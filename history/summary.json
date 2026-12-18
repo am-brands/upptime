@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.64%",
     "time": 350,
-    "timeDay": 311,
-    "timeWeek": 244,
+    "timeDay": 228,
+    "timeWeek": 263,
     "timeMonth": 336,
-    "timeYear": 357,
+    "timeYear": 356,
     "dailyMinutesDown": {
       "2026-07-24": 106,
       "2026-08-01": 217,
@@ -55,7 +55,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/us.cerveceriadecolima.com.ico",
     "slug": "cerveceria-de-colima",
     "status": "down",
-    "uptime": "4.72%",
+    "uptime": "4.71%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -66,7 +66,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 313,
+      "2026-12-18": 280,
+      "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -429,8 +430,7 @@
       "2025-12-22": 1440,
       "2025-12-21": 1440,
       "2025-12-20": 1440,
-      "2025-12-19": 1440,
-      "2025-12-18": 1440
+      "2025-12-19": 1440
     }
   }
 ]
